@@ -5,6 +5,6 @@
 [Лаба](./notebooks/Nlab-2.ipynb)  
 
 ## 📄 Отчет  
-[Отчет](./otchet/lab2.pdf) 
+[Отчет](./report/lab2.pdf) 
 
 ---
