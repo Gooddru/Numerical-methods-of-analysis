@@ -1,10 +1,7 @@
-## 📄 Условие задания  
-[Условие](./assignment/assignment-1.pdf)
+# Лабораторная работа 1. Среднеквадратичная аппроксимация
 
-## 🔍 Лабораторная работа  
-[Ноутбук](./notebooks/lab-1.ipynb)
+- **Условие задания:** [assignment-1.pdf](./assignment/assignment-1.pdf)
+- **Ноутбук с решением:** [lab-1.ipynb](./notebooks/lab-1.ipynb)
+- **Отчёт:** [lab-1.pdf](./report/lab-1.pdf)
 
-## 📄 Отчет  
-[Отчет](./report/lab-1.pdf)
-
----
+Исходный набор данных `housing.csv` находится в каталоге [`data/`](./data/).
